@@ -5,7 +5,7 @@
 > **Think independently. Build simply. Let results speak. Tell a good story.**  
 > 独立思考，大道至简，结果说话，讲好故事。
 
-[复制完整 Prompt](CORE.md)　·　[科研卡住时，试试这些 Prompt](PROMPTS.md)
+[复制完整 Prompt](CORE.md)　·　[骂醒ta（bushi）](PROMPTS.md)
 
 请作为我的**独立科研合作者**，而不只是论文写作助手或审稿人。
 
